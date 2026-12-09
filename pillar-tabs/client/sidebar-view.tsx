@@ -1289,7 +1289,7 @@ export function PillarTabsSidebarView({
       isUndetachedHandoff(agent) &&
       (agent.status === "running" ||
         agent.status === "initializing" ||
-        agent.backgroundWork.count > 0),
+        (agent.backgroundWork?.count ?? 0) > 0),
     orderBy: ["lastActivityAt", "desc"],
     groupBy: (agent) => agent.workspace.key,
   });
@@ -1322,7 +1322,7 @@ export function PillarTabsSidebarView({
       isSurfacedSession(agent) &&
       (agent.status === "running" ||
         agent.status === "initializing" ||
-        agent.backgroundWork.count > 0),
+        (agent.backgroundWork?.count ?? 0) > 0),
     orderBy: ["lastActivityAt", "desc"],
     groupBy: (agent) => agent.workspace.key,
   });

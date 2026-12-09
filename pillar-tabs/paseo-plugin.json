@@ -2,6 +2,9 @@
   "id": "pillar-tabs",
   "name": "Pillar Tabs",
   "description": "Two-row pillar sidebar view with configurable tabs, Read later session bookmarks, quiet Monet Water Lilies and Tiffany Blue status dots, daemon permission tracking, and an optional Warm Paper light theme.",
+  "media": [
+    "assets/screenshot.png"
+  ],
   "requirements": {
     "paseo": ">=0.19.3"
   }
